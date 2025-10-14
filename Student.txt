@@ -1,0 +1,8 @@
+ID: 345
+Name: Allan
+Class: art
+Phone number: 120385777
+ID: 234
+Name: Bong Li Zhen
+Class: science
+Phone number: 123443381

@@ -1,0 +1,76 @@
+ID: 234
+Name: Bong Li Zhen
+Class: science
+Phone number: +60123443381
+
+Exam Result for 234
+Core Subjects: 
+Bahasa Melayu: 67
+English: 48
+Chinese: 89
+Mathematics: 34
+History: 69
+Moral: 98
+
+Science Stream Subjects: 
+Physics: 87
+Chemistry: 56
+Biology: 76
+Additional Mathematics: 85
+ID: 250
+Name: Goo Kai Han
+Class: Art
+Phone number: +60125664432
+
+Exam Result for 250
+Core Subjects: 
+Bahasa Melayu: 78
+English: 67
+Chinese: 65
+Mathematics: 88
+History: 60
+Moral: 98
+
+Art Stream Subjects: 
+Accounting: 59
+Economics: 67
+Business: 65
+Geography: 78
+ID: 250
+Name: Goo Kai Han
+Class: Art
+Phone number: +60123667789
+
+Exam Result for 250
+Core Subjects: 
+Bahasa Melayu: 78
+English: 67
+Chinese: 78
+Mathematics: 56
+History: 85
+Moral: 98
+
+Art Stream Subjects: 
+Accounting: 38
+Economics: 78
+Business: 67
+Geography: 65
+ID: 250
+Name: Goo Kai Han
+Class: Art
+Phone number: +60124556678
+
+Exam Result for 250
+Core Subjects: 
+Bahasa Melayu: 78
+English: 56
+Chinese: 98
+Mathematics: 54
+History: 67
+Moral: 87
+
+Art Stream Subjects: 
+Accounting: 78
+Economics: 65
+Business: 78
+Geography: 98
